@@ -8,6 +8,9 @@ const hanken = Hanken_Grotesk({
   subsets: ["latin"],
 });
 
+// One of the themes in themes.css.
+const THEME = "neon";
+
 export const metadata: Metadata = {
   title: { default: "Poker Analysis", template: "%s | Poker Analysis" },
   description: "Explore your poker hands and ask questions about your game.",
@@ -15,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${hanken.variable} antialiased`}>
+    <html lang="en" data-theme={THEME} className={`${hanken.variable} antialiased`}>
       <body className="flex h-dvh flex-col font-sans">
         <SiteHeader />
         <main className="flex min-h-0 flex-1 flex-col">{children}</main>

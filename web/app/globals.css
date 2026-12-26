@@ -1,29 +1,37 @@
 @import "tailwindcss";
+@import "./themes.css";
 
-@theme {
-  --color-ink-black: #000814;
-  --color-prussian-blue: #001d3d;
-  --color-regal-navy: #003566;
-  --color-school-bus-yellow: #ffc300;
-  --color-gold: #ffd60a;
-
-  /* Text tints to go with the palette */
-  --color-mist: #f1f6fc;
-  --color-mist-dim: #a3b9d3;
-}
-
+/* Makes each theme colour a Tailwind class, such as bg-header or text-muted. */
 @theme inline {
   --font-sans: var(--font-hanken);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-focus-ring: var(--focus-ring);
+  --color-header: var(--header);
+  --color-tab: var(--tab);
+  --color-tab-active: var(--tab-active);
+  --color-tab-indicator: var(--tab-indicator);
+  --color-message: var(--message);
+  --color-message-text: var(--message-text);
+  --color-input: var(--input);
+  --color-input-text: var(--input-text);
+  --color-input-placeholder: var(--input-placeholder);
+  --color-input-border: var(--input-border);
+  --color-input-border-focus: var(--input-border-focus);
+  --color-button: var(--button);
+  --color-button-text: var(--button-text);
+  --color-button-hover: var(--button-hover);
+  --color-button-disabled: var(--button-disabled);
+  --color-button-disabled-text: var(--button-disabled-text);
 }
 
 @layer base {
-  html {
-    color-scheme: dark;
-  }
-
   body {
-    background: var(--color-ink-black);
-    color: var(--color-mist);
+    background: var(--background);
+    color: var(--foreground);
   }
 
   button:not(:disabled) {
@@ -31,7 +39,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-gold);
+    outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
   }
 }

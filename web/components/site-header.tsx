@@ -13,7 +13,7 @@ export function SiteHeader() {
   const pathname = usePathname();
 
   return (
-    <header className="shrink-0 border-b border-regal-navy bg-prussian-blue">
+    <header className="shrink-0 border-b border-border bg-header">
       <div className="flex h-14 items-stretch gap-4 px-4 sm:gap-8 sm:px-6">
         <span className="hidden items-center font-semibold tracking-tight sm:flex">
           Poker Analysis
@@ -28,8 +28,8 @@ export function SiteHeader() {
                 aria-current={active ? "page" : undefined}
                 className={`flex items-center border-b-2 pt-0.5 text-[0.9375rem] whitespace-nowrap transition-colors ${
                   active
-                    ? "border-school-bus-yellow text-mist"
-                    : "border-transparent text-mist-dim hover:text-mist"
+                    ? "border-tab-indicator text-tab-active"
+                    : "border-transparent text-tab hover:text-tab-active"
                 }`}
               >
                 {label}

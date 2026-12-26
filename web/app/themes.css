@@ -1,0 +1,65 @@
+/*
+ * Themes. Each block sets every colour the site uses, named by the element it
+ * colours. To add one, copy a block, rename it and change the values. To switch,
+ * set THEME in app/layout.tsx.
+ */
+
+[data-theme="navy"] {
+  color-scheme: dark; /* light or dark browser controls */
+
+  --background: #000814;
+  --foreground: #f1f6fc; /* main text */
+  --muted: #a3b9d3; /* secondary text */
+  --border: #003566; /* divider lines and scrollbar */
+  --focus-ring: #ffd60a; /* keyboard focus outline */
+
+  --header: #001d3d;
+  --tab: #a3b9d3;
+  --tab-active: #f1f6fc;
+  --tab-indicator: #ffc300; /* line under the active tab */
+
+  --message: #003566; /* the user's chat bubbles */
+  --message-text: #f1f6fc;
+
+  --input: #001d3d;
+  --input-text: #f1f6fc;
+  --input-placeholder: #a3b9d3;
+  --input-border: #003566;
+  --input-border-focus: #ffc300;
+
+  --button: #ffc300;
+  --button-text: #000814;
+  --button-hover: #ffd60a;
+  --button-disabled: #003566;
+  --button-disabled-text: #a3b9d3;
+}
+
+[data-theme="neon"] {
+  color-scheme: dark;
+
+  --background: #0f0820;
+  --foreground: #f8f4ff;
+  --muted: #bcaedb;
+  --border: #3a2468;
+  --focus-ring: #3a86ff;
+
+  --header: #1b0f38;
+  --tab: #bcaedb;
+  --tab-active: #f8f4ff;
+  --tab-indicator: #ff006e;
+
+  --message: #8338ec;
+  --message-text: #ffffff;
+
+  --input: #1b0f38;
+  --input-text: #f8f4ff;
+  --input-placeholder: #bcaedb;
+  --input-border: #8338ec;
+  --input-border-focus: #3a86ff;
+
+  --button: #ffbe0b;
+  --button-text: #0f0820;
+  --button-hover: #fb5607;
+  --button-disabled: #3a2468;
+  --button-disabled-text: #bcaedb;
+}
